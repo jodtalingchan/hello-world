@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Welcome — a clean, modern homepage you can customize.">
+  <title>Your Name — Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="logo" href="#">Your Name</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span>
+        <span></span>
+      </button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-eyebrow">Designer · Developer · Builder</p>
+      <h1 class="hero-title">
+        I craft thoughtful<br>
+        <em>digital experiences</em>
+      </h1>
+      <p class="hero-lead">
+        A simple homepage starter you can shape into a portfolio, business site, or product landing page.
+        Replace this copy with your own story.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Get in touch</a>
+        <a class="btn btn-ghost" href="#work">See my work</a>
+      </div>
+    </section>
+
+    <section id="work" class="section work">
+      <div class="section-header">
+        <h2>Selected work</h2>
+        <p>Three project cards — swap in your own projects, screenshots, and links.</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="card-visual card-visual-1" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Project</span>
+            <h3>Project One</h3>
+            <p>A short description of what you built and why it matters.</p>
+            <a href="#" class="card-link">View project →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-visual card-visual-2" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Project</span>
+            <h3>Project Two</h3>
+            <p>Highlight the tech stack, your role, or the outcome.</p>
+            <a href="#" class="card-link">View project →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-visual card-visual-3" aria-hidden="true"></div>
+          <div class="card-body">
+            <span class="card-tag">Project</span>
+            <h3>Project Three</h3>
+            <p>Keep it scannable — one sentence is often enough.</p>
+            <a href="#" class="card-link">View project →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="about-inner">
+        <h2>About</h2>
+        <p>
+          Use this section to introduce yourself or your company. Who are you? What do you care about?
+          What problems do you solve? A few honest paragraphs go a long way.
+        </p>
+        <ul class="stats">
+          <li>
+            <span class="stat-value">5+</span>
+            <span class="stat-label">Years experience</span>
+          </li>
+          <li>
+            <span class="stat-value">12</span>
+            <span class="stat-label">Projects shipped</span>
+          </li>
+          <li>
+            <span class="stat-value">∞</span>
+            <span class="stat-label">Coffee consumed</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-inner">
+        <h2>Let's build something</h2>
+        <p>Drop a line — or wire this button to your email, Calendly, or contact form.</p>
+        <a class="btn btn-primary btn-large" href="mailto:you@example.com">you@example.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Built with Grok Build.</p>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
